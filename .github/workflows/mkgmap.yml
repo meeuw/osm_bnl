@@ -18,18 +18,18 @@ jobs:
       - id: geofabrik-belgium
         uses: ./.github/actions/cached-download
         with:
-          filename: belgium-261210.osm.pbf
-          url: https://download.geofabrik.de/europe/belgium/belgium-261210.osm.pbf
+          filename: belgium-261211.osm.pbf
+          url: https://download.geofabrik.de/europe/belgium/belgium-261211.osm.pbf
       - id: geofabrik-netherlands
         uses: ./.github/actions/cached-download
         with:
-          filename: netherlands-261210.osm.pbf
-          url: https://download.geofabrik.de/europe/netherlands/netherlands-261210.osm.pbf
+          filename: netherlands-261211.osm.pbf
+          url: https://download.geofabrik.de/europe/netherlands/netherlands-261211.osm.pbf
       - id: geofabrik-luxembourg
         uses: ./.github/actions/cached-download
         with:
-          filename: luxembourg-261210.osm.pbf
-          url: https://download.geofabrik.de/europe/luxembourg/luxembourg-261210.osm.pbf
+          filename: luxembourg-261211.osm.pbf
+          url: https://download.geofabrik.de/europe/luxembourg/luxembourg-261211.osm.pbf
       - id: bounds
         uses: ./.github/actions/cached-download
         with:
@@ -88,7 +88,7 @@ jobs:
       - id: cities15000
         uses: ./.github/actions/cached-download
         with:
-          filename: 336ffa-66252b6dacc25.zip
+          filename: 33703d-66266d281a1b3.zip
           url: http://download.geonames.org/export/dump/cities15000.zip
       - uses: actions/setup-java@v3
         with:
