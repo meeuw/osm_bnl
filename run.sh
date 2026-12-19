@@ -4,12 +4,12 @@ mkdir -p names
 
 [ -f "$CACHE/osmosis-0.49.2.zip" ] || wcurl -o $CACHE/osmosis-0.49.2.zip https://github.com/openstreetmap/osmosis/releases/download/0.49.2/osmosis-0.49.2.zip
 echo osmosis-0.49.2.zip > names/osmosis
-[ -f "$CACHE/belgium-261217.osm.pbf" ] || wcurl -o $CACHE/belgium-261217.osm.pbf https://download.geofabrik.de/europe/belgium/belgium-261217.osm.pbf
-echo belgium-261217.osm.pbf > names/geofabrik-belgium
-[ -f "$CACHE/netherlands-261217.osm.pbf" ] || wcurl -o $CACHE/netherlands-261217.osm.pbf https://download.geofabrik.de/europe/netherlands/netherlands-261217.osm.pbf
-echo netherlands-261217.osm.pbf > names/geofabrik-netherlands
-[ -f "$CACHE/luxembourg-261217.osm.pbf" ] || wcurl -o $CACHE/luxembourg-261217.osm.pbf https://download.geofabrik.de/europe/luxembourg/luxembourg-261217.osm.pbf
-echo luxembourg-261217.osm.pbf > names/geofabrik-luxembourg
+[ -f "$CACHE/belgium-261218.osm.pbf" ] || wcurl -o $CACHE/belgium-261218.osm.pbf https://download.geofabrik.de/europe/belgium/belgium-261218.osm.pbf
+echo belgium-261218.osm.pbf > names/geofabrik-belgium
+[ -f "$CACHE/netherlands-261218.osm.pbf" ] || wcurl -o $CACHE/netherlands-261218.osm.pbf https://download.geofabrik.de/europe/netherlands/netherlands-261218.osm.pbf
+echo netherlands-261218.osm.pbf > names/geofabrik-netherlands
+[ -f "$CACHE/luxembourg-261218.osm.pbf" ] || wcurl -o $CACHE/luxembourg-261218.osm.pbf https://download.geofabrik.de/europe/luxembourg/luxembourg-261218.osm.pbf
+echo luxembourg-261218.osm.pbf > names/geofabrik-luxembourg
 [ -f "$CACHE/bounds-20261211.zip" ] || wcurl -o $CACHE/bounds-20261211.zip http://osm.thkukuk.de/data/bounds-20261211.zip
 echo bounds-20261211.zip > names/bounds
 [ -f "$CACHE/sea-20261216230000.zip" ] || wcurl -o $CACHE/sea-20261216230000.zip http://osm.thkukuk.de/data/sea-20261216230000.zip
@@ -32,8 +32,8 @@ echo 5c4402-62ed305a14a16.zip > names/Hoehendaten_Freizeitkarte_BEL
 echo 3d557b-62ed30b3b735d.zip > names/Hoehendaten_Freizeitkarte_NLD
 [ -f "$CACHE/17dc23-62ed30c666547.zip" ] || wcurl -o $CACHE/17dc23-62ed30c666547.zip http://develop.freizeitkarte-osm.de/ele_20_100_500/Hoehendaten_Freizeitkarte_LUX.osm.pbf
 echo 17dc23-62ed30c666547.zip > names/Hoehendaten_Freizeitkarte_LUX
-[ -f "$CACHE/33744e-662df977a1b48.zip" ] || wcurl -o $CACHE/33744e-662df977a1b48.zip http://download.geonames.org/export/dump/cities15000.zip
-echo 33744e-662df977a1b48.zip > names/cities15000
+[ -f "$CACHE/3374ac-662f3c9771a08.zip" ] || wcurl -o $CACHE/3374ac-662f3c9771a08.zip http://download.geonames.org/export/dump/cities15000.zip
+echo 3374ac-662f3c9771a08.zip > names/cities15000
 MERGED=$(cat \
   $CACHE/$(< names/osmosis) \
   $CACHE/$(< names/geofabrik-belgium) \
