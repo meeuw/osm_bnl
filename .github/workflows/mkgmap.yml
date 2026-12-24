@@ -18,18 +18,18 @@ jobs:
       - id: geofabrik-belgium
         uses: ./.github/actions/cached-download
         with:
-          filename: belgium-261221.osm.pbf
-          url: https://download.geofabrik.de/europe/belgium/belgium-261221.osm.pbf
+          filename: belgium-261223.osm.pbf
+          url: https://download.geofabrik.de/europe/belgium/belgium-261223.osm.pbf
       - id: geofabrik-netherlands
         uses: ./.github/actions/cached-download
         with:
-          filename: netherlands-261221.osm.pbf
-          url: https://download.geofabrik.de/europe/netherlands/netherlands-261221.osm.pbf
+          filename: netherlands-261223.osm.pbf
+          url: https://download.geofabrik.de/europe/netherlands/netherlands-261223.osm.pbf
       - id: geofabrik-luxembourg
         uses: ./.github/actions/cached-download
         with:
-          filename: luxembourg-261221.osm.pbf
-          url: https://download.geofabrik.de/europe/luxembourg/luxembourg-261221.osm.pbf
+          filename: luxembourg-261223.osm.pbf
+          url: https://download.geofabrik.de/europe/luxembourg/luxembourg-261223.osm.pbf
       - id: bounds
         uses: ./.github/actions/cached-download
         with:
@@ -38,8 +38,8 @@ jobs:
       - id: sea
         uses: ./.github/actions/cached-download
         with:
-          filename: sea-20261218230000.zip
-          url: http://osm.thkukuk.de/data/sea-20261218230000.zip
+          filename: sea-20261222230000.zip
+          url: http://osm.thkukuk.de/data/sea-20261222230000.zip
       - id: mkgmap
         uses: ./.github/actions/cached-download
         with:
@@ -88,7 +88,7 @@ jobs:
       - id: cities15000
         uses: ./.github/actions/cached-download
         with:
-          filename: 3377f1-6633032ec9e6f.zip
+          filename: 337acf-663583af2bda3.zip
           url: http://download.geonames.org/export/dump/cities15000.zip
       - uses: actions/setup-java@v3
         with:
